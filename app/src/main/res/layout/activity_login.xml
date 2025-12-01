@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loginLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/appTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SARTU"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#D4A54C"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="48dp"/>
+
+    <EditText
+        android:id="@+id/erabiltzailea"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Erabiltzailea"
+        android:textColor="#000000"
+        android:textColorHint="#777777"
+        android:padding="14dp"
+        android:background="@drawable/input_box"
+        app:layout_constraintTop_toBottomOf="@id/appTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp" />
+
+    <EditText
+        android:id="@+id/pasahitza"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Pasahitza"
+        android:textColor="#000000"
+        android:textColorHint="#777777"
+        android:padding="14dp"
+        android:background="@drawable/input_box"
+        android:inputType="textPassword"
+        app:layout_constraintTop_toBottomOf="@id/erabiltzailea"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/loginBtn"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:text="SARTU"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:background="@drawable/gold_button"
+        app:layout_constraintTop_toBottomOf="@id/pasahitza"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="28dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
